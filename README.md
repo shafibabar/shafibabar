@@ -53,6 +53,7 @@ Non-functional requirements rarely get the same attention as features, but in re
 ### Let's connect
 
 - LinkedIn: [[/in/shafibabar](https://www.linkedin.com/in/shafibabar/)]
+- Portfolio: [[GitHub](https://shafibabar.github.io/shafibabar/)]
 
 ---
 
